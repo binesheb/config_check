@@ -145,3 +145,4 @@ if($AskingPrice){Write-Host "Asking:        ₹$AskingPrice"}
 Write-Host "Price ceiling: ₹$ceiling"
 Write-Host "VERDICT:       $verdict" -ForegroundColor $(if($verdict -eq 'BUY'){'Green'}elseif($verdict -eq 'NEGOTIATE'){'Yellow'}else{'Red'})
 Write-Host "Reports:       $OutputDirectory" -ForegroundColor Green
+Write-Warning 'Reports may contain device identifiers and system event details. Review before sharing.'
