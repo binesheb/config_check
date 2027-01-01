@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
  [decimal]$AskingPrice=0,
  [switch]$Quick,
